@@ -27,7 +27,44 @@
 
 It combines modern web technologies with artificial intelligence to provide an integrated environment for patient management, appointment handling, and AI-assisted health recommendations.
 
-The platform aims to simplify the interaction between patients and healthcare services through an intuitive interface and intelligent digital assistance.
+The platform aims to simplify interactions between patients and healthcare services through an intuitive interface and intelligent digital assistance.
+
+---
+
+## 📸 Application Preview
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+<img src="./screenshots/landing.png" width="100%" alt="AYURCASE Screenshot 1" />
+</td>
+<td width="50%">
+<img src="./screenshots/login.png" width="100%" alt="AYURCASE Screenshot 2" />
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="./screenshots/patient-home.png" width="100%" alt="AYURCASE Screenshot 3" />
+</td>
+<td width="50%">
+<img src="./screenshots/ai.png" width="100%" alt="AYURCASE Screenshot 4" />
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="./screenshots/appointment.png" width="100%" alt="AYURCASE Screenshot 3" />
+</td>
+<td width="50%">
+<img src="./screenshots/doctor.png" width="100%" alt="AYURCASE Screenshot 4" />
+</td>
+</tr>
+</table>
+
+</div>
+
+---
 
 ## ✨ Key Features
 
@@ -36,8 +73,9 @@ The platform aims to simplify the interaction between patients and healthcare se
 <td width="50%">
 
 ### 🤖 AI Health Assistant
+
 - AI-powered health recommendations.
-- Gemini API integration.
+- Google Gemini API integration.
 - Symptom-based information processing.
 - Interactive AI response interface.
 
@@ -45,6 +83,7 @@ The platform aims to simplify the interaction between patients and healthcare se
 <td width="50%">
 
 ### 👤 User Management
+
 - User account management.
 - Patient information handling.
 - Account-related operations.
@@ -56,6 +95,7 @@ The platform aims to simplify the interaction between patients and healthcare se
 <td width="50%">
 
 ### 📅 Appointment Management
+
 - Appointment handling.
 - Appointment confirmation emails.
 - Organized patient interactions.
@@ -65,6 +105,7 @@ The platform aims to simplify the interaction between patients and healthcare se
 <td width="50%">
 
 ### 📧 Email Integration
+
 - Automated welcome emails.
 - Appointment confirmation notifications.
 - Account deletion notifications.
@@ -75,6 +116,7 @@ The platform aims to simplify the interaction between patients and healthcare se
 </table>
 
 ### 🎨 User Experience
+
 - Clean and intuitive interface.
 - Responsive web design.
 - Interactive components.
@@ -94,11 +136,11 @@ The platform aims to simplify the interaction between patients and healthcare se
 
 <img src="https://skillicons.dev/icons?i=python,flask" />
 
-### Database & AI
+### Database
 
 <img src="https://skillicons.dev/icons?i=sqlite" />
 
-<br/>
+### AI & Email Services
 
 <img src="https://img.shields.io/badge/Google-Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 <img src="https://img.shields.io/badge/Brevo-Email%20API-0B996E?style=for-the-badge" />
@@ -109,24 +151,24 @@ The platform aims to simplify the interaction between patients and healthcare se
 
 </div>
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Webpage structure |
-| CSS3 | Styling and responsive layouts |
-| JavaScript | Frontend interactivity |
-| Python | Backend development |
-| Flask | REST API and server-side logic |
-| SQLite | Database management |
-| Google Gemini API | AI-powered recommendations |
-| Brevo API | Transactional email services |
-| Gunicorn | Production WSGI server |
-| Render | Backend deployment |
+| Technology        | Purpose                        |
+| ----------------- | ------------------------------ |
+| HTML5             | Webpage structure              |
+| CSS3              | Styling and responsive layouts |
+| JavaScript        | Frontend interactivity         |
+| Python            | Backend development            |
+| Flask             | REST API and server-side logic |
+| SQLite            | Database management            |
+| Google Gemini API | AI-powered recommendations     |
+| Brevo API         | Transactional email services   |
+| Gunicorn          | Production WSGI server         |
+| Render            | Backend deployment             |
 
 ---
 
 ## ⚙️ How It Works
 
-AYURCASE connects the frontend, backend, database, and AI services to create an integrated healthcare experience.
+AYURCASE connects the frontend, backend, database, and external services to create an integrated healthcare experience.
 
 ```mermaid
 flowchart TD
@@ -180,14 +222,16 @@ cd AYURCASE
 python -m venv venv
 ```
 
-Activate it:
+Activate the environment:
 
 **Windows:**
+
 ```bash
 venv\Scripts\activate
 ```
 
 **macOS / Linux:**
+
 ```bash
 source venv/bin/activate
 ```
@@ -240,6 +284,13 @@ AYURCASE/
 │   ├── email_service.py
 │   └── ayurcase.db
 │
+├── assets/
+│   └── screenshots/
+│       ├── homepage.png
+│       ├── ai-assistant.png
+│       ├── appointments.png
+│       └── dashboard.png
+│
 ├── index.html
 ├── style.css
 ├── script.js
@@ -258,16 +309,17 @@ AYURCASE/
 
 The AYURCASE backend is deployed using **Render**.
 
-| Component | Platform / Service |
-|---|---|
-| Backend hosting | Render |
-| Application server | Gunicorn |
-| AI integration | Google Gemini API |
-| Email service | Brevo API |
-| Database | SQLite |
+| Component          | Platform / Service |
+| ------------------ | ------------------ |
+| Backend Hosting    | Render             |
+| Application Server | Gunicorn           |
+| AI Integration     | Google Gemini API  |
+| Email Service      | Brevo API          |
+| Database           | SQLite             |
 
-**Backend deployment:**  
-https://ayurcase-u601.onrender.com/
+**Backend Deployment:**
+
+[https://ayurcase-u601.onrender.com/](https://ayurcase-u601.onrender.com/)
 
 ---
 
@@ -313,7 +365,7 @@ AI-generated recommendations are informational and must not be considered a subs
 
 ### 🌿 AYURCASE
 
-*Making Healthcare Smarter, Simpler & More Accessible.*
+_Making Healthcare Smarter, Simpler & More Accessible._
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:14B8A6,100:84CC16&height=120&section=footer" width="100%" />
 
